@@ -1,0 +1,10 @@
+Welcome to the Entrega_Ingenieria_Software wiki!
+
+El SRS:
+[SRS](https://docs.google.com/document/d/1EIB1w-AxjcsbKqdS06rnuBWYi0NZhPRIYR6jyiAJfgY/edit?usp=sharing)
+
+Entrevista 1:
+[Entrevista1](https://docs.google.com/document/d/1lLWGkSnz-FGTLFXU3LAl3eqhjjfH9FFN6LIRhYrTAIY/edit?usp=sharing)
+
+Entrevista2:
+[Entrevista2](https://docs.google.com/document/d/1xol1RmwdisMJqyRS301seQcWFRx7YKMR11SRM_0Qvl4/edit?usp=sharing)
