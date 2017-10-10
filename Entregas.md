@@ -8,4 +8,4 @@ Primera entrega:
 
 Segunda entrega:
 
-[Diagrama](https://drive.google.com/file/d/0B-I_fWhd0e1-cmZDVVNxYm5jZnM/view?usp=sharing)
+[DER](https://drive.google.com/file/d/0B-I_fWhd0e1-cmZDVVNxYm5jZnM/view?usp=sharing)
