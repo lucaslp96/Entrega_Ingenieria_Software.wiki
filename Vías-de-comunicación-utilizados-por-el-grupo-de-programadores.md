@@ -1,0 +1,1 @@
+  El equipo usa como herramienta principal [Whatsapp](https://www.whatsapp.com/?l=es) para la discución o avisos sobre trabajo sobre el pryecto, y como herramienta secundaria [Discord](https://discordapp.com/).
