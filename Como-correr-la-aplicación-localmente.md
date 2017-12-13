@@ -10,6 +10,6 @@
 
 `rails s`
 
-luego abrir en el navegador:
+luego abrir en el navegador el enlace:
 
 `localhost:3000`
